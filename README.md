@@ -13,4 +13,4 @@ Financial planning and spending pattern analysis
 
 Savings prediction using Linear Regression
 
-Interactive application development using Streamli
+Interactive application development using Streamlit
